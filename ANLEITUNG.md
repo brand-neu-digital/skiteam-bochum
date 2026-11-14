@@ -8,6 +8,24 @@ Diese Anleitung richtet sich an alle, die die Website pflegen, und ausdrücklich
 2. **Inhalte stehen in Datendateien** (`data/*.json`), nicht im HTML. Für neue Beiträge oder Reisetermine muss fast nie eine HTML-Datei angefasst werden.
 3. Jede Änderung, die auf GitHub im Branch `main` landet, wird von **Plesk automatisch auf den Webserver übertragen**. Es gibt keinen manuellen Upload.
 
+## ⚠️ Design-Schutz: Das Design bleibt, wie es ist
+
+Das Design dieser Website wurde in vielen Abstimmungsrunden erarbeitet und ist freigegeben (Yetis-Design: Graphit, Eisblau, Schneefall, Parallax-Berge, Laufband, Pisten-Linie mit Stationen). **Folgendes bleibt genau so, wie es erstellt ist:**
+
+- das Layout (Aufbau, Reihenfolge und Anordnung der Bereiche, Abstände, Raster)
+- der Look (Stil, Effekte, Animationen, Hell-/Dunkelmodus)
+- die Farben
+- die Typografie (Schriften, Schriftgrößen, Schriftschnitte)
+- die Art der Bilder (Bildsprache, Motive, Bildausschnitte)
+- die Größen der Bilder (Abmessungen, Seitenverhältnisse)
+- das Bildformat (WebP mit 80 % Qualität)
+- das Logo (niemals verzerren, nie verändern)
+- Navigation, Icons, Schaltflächen und alle übrigen gestalterischen Elemente
+
+**Inhaltliche Änderungen sind jederzeit erlaubt** und dürfen sofort umgesetzt werden: Texte, Termine, neue oder entfernte Beiträge und Fotos (im vorhandenen Format), Kontaktdaten, Impressum, Datenschutz, Links.
+
+**Änderungen am Layout oder am Look brauchen eine ausdrückliche Genehmigung von Oliver Kranz (brand-neu-digital).** Wer Farben, Typografie, Bildstil, Bildgrößen, Anordnung oder sonstige Gestaltung ändern möchte, fragt vorher nach und setzt erst nach der Freigabe um. Das gilt für Menschen genauso wie für Claude und andere KI-Assistenten: Bei einem gestalterischen Änderungswunsch zuerst nachfragen, nicht eigenmächtig umsetzen. Im Zweifel gilt eine Änderung als gestalterisch.
+
 ## Aufbau
 
 ```
