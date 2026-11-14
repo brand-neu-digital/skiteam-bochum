@@ -1,0 +1,15 @@
+# Interne Pflege-Dateien nicht ausliefern (Anleitung, Hilfsskripte)
+<FilesMatch "\.(md|py)$">
+  Require all denied
+</FilesMatch>
+RedirectMatch 404 ^/werkzeuge/
+
+# Bilder, Schriften, Styles eine Woche im Browser zwischenspeichern
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType image/webp "access plus 7 days"
+  ExpiresByType font/woff2 "access plus 30 days"
+  ExpiresByType text/css "access plus 1 day"
+  ExpiresByType application/javascript "access plus 1 day"
+  ExpiresByType application/json "access plus 10 minutes"
+</IfModule>

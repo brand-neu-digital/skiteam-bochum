@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SkiTeam Bochum – Yetis aus Leidenschaft e.V.</title>
+<meta name="description" content="Skiverein aus Bochum mit eigener DSV-Skischule: gemeinsame Skireisen, Skilehrerausbildung und Vereinsleben. Werde ein Yeti!">
+<link rel="icon" href="img/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preload" href="fonts/big-shoulders-display-latin-900-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="css/start.css">
+</head>
+<body>
+<header class="top" id="top">
+  <div class="wrap">
+    <a class="brand" href="#start" aria-label="SkiTeam Bochum, zum Anfang">
+      <img src="img/logo.webp" alt="" width="58" height="50">
+      <span>SkiTeam Bochum<small>Yetis aus Leidenschaft e.V.</small></span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Hauptnavigation">
+      <a href="#ueber-uns">Über uns</a>
+      <a href="#reisen">Reisen</a>
+      <a href="#skischule">Skischule</a>
+      <a href="#journal">Yetis on Snow</a>
+      <a href="#mitglied">Mitglied werden</a>
+      <a href="#kontakt">Kontakt</a>
+    </nav>
+    <div class="social">
+      <a class="icon-btn" href="https://calendar.google.com/calendar/embed?src=3c7bchvc1fch0t4f56uhcki54g%40group.calendar.google.com&amp;ctz=Europe%2FBerlin" target="_blank" rel="noopener" aria-label="Vereinskalender öffnen" title="Vereinskalender">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2h2v2h6V2h2v2h3a1 1 0 0 1 1 1v15a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h3V2Zm12 8H5v9h14v-9Zm-9 2v2H7v-2h3Zm4 0v2h-3v-2h3Z"/></svg>
+      </a>
+      <a class="icon-btn" href="https://www.facebook.com/skiteambochum" target="_blank" rel="noopener" aria-label="SkiTeam Bochum auf Facebook" title="Facebook">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 22v-8.2h2.8l.4-3.2h-3.2V8.5c0-.9.3-1.6 1.6-1.6h1.7V4.1c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.4H7.3v3.2h2.8V22h3.4Z"/></svg>
+      </a>
+    </div>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav">Menü</button>
+  </div>
+</header>
+
+<main id="start">
+  <section class="hero" aria-label="Willkommen">
+    <div class="hero-photo" id="heroPhoto" aria-hidden="true"></div>
+    <canvas id="snow" aria-hidden="true"></canvas>
+    <div class="wrap">
+      <div class="hero-load">
+        <p class="eyebrow" style="color:var(--ice)">Skiverein · Bochum · seit 2013</p>
+        <h1>Skiteam<span class="l2">Bochum</span></h1>
+        <p class="tag hand">Yetis aus Leidenschaft</p>
+        <p class="lead">Wir sind ein junges, sportliches Team aus dem Ruhrgebiet: gemeinsam Skifahren, Technik lernen und mit Skilehrern unterwegs, die selbst ausbilden.</p>
+        <div class="cta-row">
+          <a class="btn btn-ice" href="#mitglied">Mitglied werden
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 5l7 7-7 7-1.4-1.4 4.6-4.6H4v-2h12.2l-4.6-4.6L13 5Z"/></svg></a>
+          <a class="btn btn-ghost" href="#reisen">Skireisen ansehen</a>
+        </div>
+      </div>
+      <img class="hero-logo" src="img/logo.webp" alt="Logo SkiTeam Bochum – Yetis aus Leidenschaft" width="600" height="517">
+    </div>
+    <div class="ridges" aria-hidden="true">
+      <div class="ridge r1" data-speed="0.25"></div>
+      <div class="ridge r2" data-speed="0.12"></div>
+      <div class="ridge r3" data-speed="0"></div>
+    </div>
+  </section>
+
+  <div class="facts wrap" aria-label="Der Verein in Zahlen">
+    <ul>
+      <li><b>2013</b><span>gegründet als SkiTeam Bochum – Yetis aus Leidenschaft e.V.</span></li>
+      <li><b>DSV</b><span>eigene, lizenzierte Skischule seit dem 11.04.2017</span></li>
+      <li><b>WSV</b><span>offizielles Mitglied im Westdeutschen Skiverband</span></li>
+      <li><b>130+</b><span>Schüler pro Schulskifahrt ehrenamtlich mitbetreut</span></li>
+    </ul>
+  </div>
+
+  <div class="trail">
+
+    <!-- ÜBER UNS -->
+    <section class="station" id="ueber-uns">
+      <span class="pin" aria-hidden="true"></span>
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <div><p class="eyebrow">Über uns</p><h2>Wer ist <span class="hand" style="color:var(--ice)">eigentlich</span> ein Yeti?</h2></div>
+        </div>
+        <div class="about">
+          <div class="story reveal">
+            <p>Wir sind Yetis aus Leidenschaft. Und warum? Weil unsere Passion der Schneesport, insbesondere das Skifahren ist.</p>
+            <p>Ein Schneemensch fühlt sich am wohlsten in seiner natürlichen Umgebung: in der Kälte und im Schnee. Er lässt sich den halben Tag den Berg runtergleiten mit eisigem Wind am Ohr. Am Nachmittag wärmt er sich in der Yeti-Bar auf und geht zurück in seine Höhle. In den wärmeren Jahreszeiten zieht er sich lieber zurück und wartet sehnsüchtig auf den neuen Schnee.</p>
+            <p>Wenn Du auch ein solcher Schneemensch bist, die kalte Jahreszeit kaum erwarten kannst und dir Nordic-Walking und Skigymnastik allein keine Befriedigung verschaffen, dann bist Du beim SkiTeam Bochum genau richtig.</p>
+            <p>Wir stehen für eine Gemeinschaft von Skifahrern aller Altersklassen, die Spaß daran haben, mit einer netten Gruppe gemeinsam Ski zu fahren. Erfahrene Mitglieder, die als Skilehrer und in der Skilehrerausbildung tätig sind, sorgen für qualitativen Skiunterricht auf unseren Fahrten und fördern potenzielle Skilehrer.</p>
+            <p class="sign">Wir freuen uns auf Dich!</p>
+          </div>
+          <aside>
+            <figure class="photo reveal"><img src="img/gruppe.webp" alt="Fünf Skifahrer lachen gemeinsam auf einer präparierten Piste" width="1024" height="765" loading="lazy" decoding="async"><figcaption>Gemeinsam auf der Piste</figcaption></figure>
+            <div class="yeti-card reveal">
+              <h3>Skiqualität oder einfach Spaß?</h3>
+              <p>Beides. Bei uns kannst Du Skiqualität kennenlernen oder einfach den Spaß an gemeinsamen Skifahrten entdecken.</p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <div class="marquee" aria-hidden="true"><div class="track"><div>Pulver · <span>Piste</span> · Gletscher · <span>Yeti-Bar</span> · Pulver · <span>Piste</span> · Gletscher · <span>Yeti-Bar</span> ·</div><div>Pulver · <span>Piste</span> · Gletscher · <span>Yeti-Bar</span> · Pulver · <span>Piste</span> · Gletscher · <span>Yeti-Bar</span> ·</div></div></div></div>
+
+    <!-- REISEN -->
+    <section class="station" id="reisen">
+      <span class="pin" aria-hidden="true"></span>
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <div><p class="eyebrow">Skireisen · Saisonprogramm</p><h2>Von Opening bis Final Season</h2></div>
+          <p>Vom Gletscherstart im Herbst über Silvester in Südtirol bis zum Saisonabschluss im Mai: Die Yetis sind fast das ganze Jahr auf Schnee.</p>
+        </div>
+        <p class="season-note" id="reisen-hinweis" hidden></p>
+        <div class="trips" id="reisen-liste"><p class="hint">Reisen werden geladen …</p></div>
+        <figure class="photo wide reveal"><img src="img/gletscher.webp" alt="Präparierte Piste und Sessellift vor verschneiten Gletschergipfeln" width="1024" height="576" loading="lazy" decoding="async"><figcaption>Gletscher pur</figcaption></figure>
+      </div>
+    </section>
+
+    <!-- SKISCHULE -->
+    <section class="station" id="skischule">
+      <span class="pin" aria-hidden="true"></span>
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <div><p class="eyebrow">DSV-Skischule · Dein Weg zum Skilehrer</p><h2>Weil Skifahren <span style="color:var(--ice)">Technik</span> ist</h2></div>
+        </div>
+        <div class="school">
+          <figure class="photo reveal"><img src="img/skischule.webp" alt="Skilehrer erklärt einer kleinen Gruppe die Technik" width="1024" height="765" loading="lazy" decoding="async"><figcaption>Unterricht auf Augenhöhe</figcaption></figure>
+          <div class="reveal">
+            <div class="badge"><b>DSV</b><span>Offiziell lizenzierte Skischule<br>des Deutschen Skiverbands seit 11.04.2017</span></div>
+            <p>Damit gehören die Yetis zum kleinen Kreis der Vereine mit eigener DSV-Skischule (Stand April 2017: 29 Vereine im WSV). Ziel ist ein hochqualitativer Unterricht für Mitglieder und alle Interessierten.</p>
+            <ol class="steps">
+              <li><div><h3>Standort bestimmen</h3><p>Training und individuelle Rückmeldung zu Deinem Fahrkönnen durch einen Lizenzträger des Vereins.</p></div></li>
+              <li><div><h3>Technik &amp; Methodik</h3><p>Hinweise zur aktuellen Skitechnik und Methodik von ausgebildeten Skilehrern.</p></div></li>
+              <li><div><h3>Vorbereitung auf die Ausbildung</h3><p>Gezielte Vorbereitung auf die Grundstufe beim Westdeutschen Skiverband, zum Beispiel in Winterberg.</p></div></li>
+              <li><div><h3>Skilehrer werden</h3><p>Yetis haben ihre Lehrgänge am Stubaier Gletscher erfolgreich abgeschlossen, einer davon als Lehrgangsbester.</p></div></li>
+            </ol>
+            <div class="people">
+              <span><b>Skischulleitung:</b> Dirk van Klev</span>
+              <span><b>Stellvertretung:</b> Janine Hannemann</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="band reveal">
+          <div class="num">130<small>+</small></div>
+          <div>
+            <h3>Ehrenamt auf der Piste</h3>
+            <p>Jedes Jahr unterstützen die Yetis die Goethe-Schule Bochum bei der Schulskifahrt der Jahrgangsstufe 9. Über 130 Schülerinnen und Schüler erleben an sechs Skitagen am Wildkogel bei Kitzbühel hochwertigen Skiunterricht, möglich durch ehrenamtliche Skilehrer aus dem Verein.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- JOURNAL -->
+    <section class="station" id="journal">
+      <span class="pin" aria-hidden="true"></span>
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <div><p class="eyebrow">Aktuell · Yetis on Snow</p><h2>Aus dem Tourenbuch</h2></div>
+          <div style="display:flex;flex-direction:column;gap:10px;align-items:flex-start"><a class="btn btn-ice" href="tourenbuch.html">Ganzes Tourenbuch öffnen <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 5l7 7-7 7-1.4-1.4 4.6-4.6H4v-2h12.2l-4.6-4.6L13 5Z"/></svg></a><p class="hint" id="tb-zahlen"></p></div>
+        </div>
+        <div class="journal" id="tb-karten" tabindex="0" aria-label="Neueste Beiträge, horizontal scrollbar"></div>
+
+        <div class="reveal">
+          <p class="eyebrow" style="margin-top:46px">Yeti Events · mehr als Schnee</p>
+          <div class="events" id="tb-events"></div>
+        </div>
+        <figure class="photo wide reveal"><img src="img/huette.webp" alt="Beleuchtete Holzhütte im Schnee, Ski lehnen an der Wand" width="1024" height="765" loading="lazy" decoding="async"><figcaption>Après-Ski in der Yeti-Bar</figcaption></figure>
+      </div>
+    </section>
+
+    <!-- MITGLIED -->
+    <section class="station" id="mitglied">
+      <span class="pin" aria-hidden="true"></span>
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <div><p class="eyebrow">Mitglied werden</p><h2>Werde ein <span class="hand" style="color:var(--ice)">Yeti</span></h2></div>
+          <p>Ein Jahresbeitrag, der weniger kostet als ein Tagesskipass. Dafür bekommst Du Gemeinschaft, Unterricht auf DSV-Niveau und die Yeti-Fahrten.</p>
+        </div>
+        <div class="prices">
+          <div class="price reveal"><span class="who">Kinder bis 18</span><span class="amt">24 €</span><span class="per">pro Jahr</span></div>
+          <div class="price reveal"><span class="who">Jugendliche bis 27</span><span class="amt">36 €</span><span class="per">pro Jahr</span></div>
+          <div class="price hi reveal"><span class="who">Erwachsene ab 28</span><span class="amt">50 €</span><span class="per">pro Jahr</span></div>
+        </div>
+        <div class="join-row reveal">
+          <a class="btn btn-dark" href="pdf/Anmeldeformular%20SkiTeam%20Bochum.pdf" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 3h2v9.2l3.6-3.6L18 10l-6 6-6-6 1.4-1.4 3.6 3.6V3ZM4 18h16v2H4v-2Z"/></svg>
+            Anmeldeformular (PDF)</a>
+          <span class="small">Beiträge laut Beitragsordnung, Stand 2015</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- KONTAKT -->
+    <section class="station" id="kontakt">
+      <span class="pin" aria-hidden="true"></span>
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <div><p class="eyebrow">Kontakt</p><h2>Schreib den Yetis</h2></div>
+        </div>
+        <div class="contact">
+          <div class="c-list reveal">
+            <div class="c-item"><span class="k">Verein</span><span class="v">SkiTeam Bochum – Yetis aus Leidenschaft e.V.</span></div>
+            <div class="c-item"><span class="k">Adresse</span><span class="v">Walburgastraße 1b<br>44807 Bochum</span></div>
+            <div class="c-item"><span class="k">E-Mail</span><span class="v"><span id="mail">info@skiteam-bochum.de</span><button class="copy" type="button" data-copy="mail">Kopieren</button></span></div>
+            <div class="c-item"><span class="k">Termine</span><span class="v"><a href="https://calendar.google.com/calendar/embed?src=3c7bchvc1fch0t4f56uhcki54g%40group.calendar.google.com&amp;ctz=Europe%2FBerlin" target="_blank" rel="noopener">Vereinskalender öffnen →</a></span></div>
+          </div>
+          <form id="cform" class="reveal" novalidate>
+            <label for="f-name">Name *<input id="f-name" name="name" required autocomplete="name"></label>
+            <label for="f-mail">E-Mail *<input id="f-mail" name="email" type="email" required autocomplete="email"></label>
+            <label for="f-msg">Nachricht *<textarea id="f-msg" name="message" required></textarea></label>
+            <button class="btn btn-ice" type="submit" style="align-self:flex-start">Nachricht vorbereiten</button>
+            <p class="form-msg" id="formMsg" hidden></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <img src="img/logo.webp" alt="SkiTeam Bochum" width="120" height="103">
+    <div>
+      <h4>Impressum</h4>
+      <p>SkiTeam Bochum – Yetis aus Leidenschaft e.V.<br>Walburgastraße 1b, 44807 Bochum<br>info@skiteam-bochum.de<br>Vorstand: Tobias Ossmann<br>Vize: Jan Hendrik Herold</p>
+    </div>
+    <div>
+      <h4>Verband</h4>
+      <p><a href="https://www.wsv-ski.de" target="_blank" rel="noopener">Offizielles Mitglied im<br>Westdeutschen Skiverband</a></p>
+    </div>
+    <div class="legal">
+      <span>© SkiTeam Bochum e.V.</span>
+      <a href="datenschutz.html">Datenschutz</a>
+      <a href="tourenbuch.html">Tourenbuch</a>
+      <a href="#start" id="toTop">Nach oben ↑</a>
+    </div>
+  </div>
+</footer>
+
+<script src="js/start.js"></script>
+</body>
+</html>

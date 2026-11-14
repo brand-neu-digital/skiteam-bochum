@@ -1,0 +1,45 @@
+{
+  "hinweis": "Programm 2022 / 2023 – die Termine der neuen Saison folgen",
+  "reisen": [
+    {
+      "monate": "Okt – Nov",
+      "von": "28.10",
+      "bis": "01.11.",
+      "ort": "Hintertux · Österreich",
+      "titel": "Season Opening",
+      "text": "Der Saisonstart auf dem Hintertuxer Gletscher, traditionell rund um Allerheiligen.",
+      "link_text": "Infos anfragen",
+      "link": "#kontakt"
+    },
+    {
+      "monate": "Dez – Jan",
+      "von": "31.12",
+      "bis": "07.01.",
+      "ort": "Kronplatz · Italien",
+      "titel": "Silvester Ski – Dolce Vita pur",
+      "text": "Ins neue Jahr am Kronplatz: Pisten ohne lange Wartezeiten, Après-Ski und Wellness im Hotel.",
+      "link_text": "Flyer & Anmeldung",
+      "link": "tourenbuch.html#2022-08-07-anmeldung-yeti-skifahrt-dolce-vita"
+    },
+    {
+      "monate": "Dez – Jan",
+      "von": "31.12",
+      "bis": "07.01.",
+      "ort": "Livigno · Italien",
+      "titel": "Christmas Ski mit Dirk",
+      "text": "Wintersport und Weihnachtsshopping im zollfreien Livigno.",
+      "link_text": "Ausschreibung",
+      "link": "tourenbuch.html#2022-08-07-anmeldung-weihnachtsfahrt-livigno"
+    },
+    {
+      "monate": "Mai",
+      "von": "17.05",
+      "bis": "21.05.",
+      "ort": "Hintertux · Österreich",
+      "titel": "Final Season – Hintertux Olé",
+      "text": "Saisonabschluss auf dem Gletscher, wenn im Ruhrgebiet schon die Grills laufen.",
+      "link_text": "Infos anfragen",
+      "link": "#kontakt"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tourenbuch – SkiTeam Bochum</title>
+<meta name="description" content="Alle Fahrten, Ausbildungen und Vereinsevents der Yetis seit 2016 – mit Berichten, Fotos und Flyern.">
+<link rel="icon" href="img/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="css/tourenbuch.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Zur Startseite"><img src="img/logo.webp" alt="" width="600" height="517"><span>SkiTeam Bochum<small>Yetis aus Leidenschaft e.V.</small></span></a>
+    <a class="back" href="index.html">← Zur Startseite</a>
+  </div>
+</header>
+
+<section class="intro">
+  <div class="wrap">
+    <p class="eyebrow" style="color:var(--ice)">Aktuell · Archiv</p>
+    <h1>Touren<span>buch</span></h1>
+    <p>Alle Beiträge der Yetis seit 2016: Fahrten, Ausbildung, Ehrenamt und Vereinsleben. Mit den Originaltexten und allen Fotos.</p>
+    <div class="stats" id="stats"></div>
+  </div>
+</section>
+
+<nav class="filters" aria-label="Beiträge filtern"><div class="wrap" id="filters"></div></nav>
+
+<main class="wrap" id="book"></main>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Fotoansicht" hidden>
+  <div class="lb-top">
+    <span class="t" id="lbTitle"></span>
+    <span class="c" id="lbCount"></span>
+    <button class="lb-btn" id="lbClose" type="button" aria-label="Schließen"><svg viewBox="0 0 24 24"><path d="M6.4 5 12 10.6 17.6 5 19 6.4 13.4 12 19 17.6 17.6 19 12 13.4 6.4 19 5 17.6 10.6 12 5 6.4Z"/></svg></button>
+  </div>
+  <div class="lb-stage" id="lbStage">
+    <button class="lb-btn prev" id="lbPrev" type="button" aria-label="Vorheriges Foto"><svg viewBox="0 0 24 24"><path d="m15.4 5 1.4 1.4L11.2 12l5.6 5.6-1.4 1.4-7-7 7-7Z"/></svg></button>
+    <img id="lbImg" alt="">
+    <button class="lb-btn next" id="lbNext" type="button" aria-label="Nächstes Foto"><svg viewBox="0 0 24 24"><path d="m8.6 19-1.4-1.4 5.6-5.6-5.6-5.6L8.6 5l7 7-7 7Z"/></svg></button>
+  </div>
+  <div class="lb-bottom"></div>
+</div>
+
+<footer><div class="wrap"><span>© SkiTeam Bochum – Yetis aus Leidenschaft e.V.</span><a href="index.html">Startseite</a><a href="index.html#kontakt">Kontakt</a><a href="datenschutz.html">Datenschutz</a></div></footer>
+
+<script src="js/tourenbuch.js"></script>
+</body>
+</html>
